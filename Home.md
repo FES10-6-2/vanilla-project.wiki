@@ -1,1 +1,5 @@
-Welcome to the vanilla-project wiki!
+# 바닐라 프로젝트
+
+## 6조 프로젝트 화이팅
+
+야호야호
